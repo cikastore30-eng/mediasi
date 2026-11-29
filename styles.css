@@ -162,3 +162,35 @@ html[data-theme="blue"] .tv-play,html[data-theme="red"] .tv-play{color:#fff}
 a.tsx-link{display:inline-flex;align-items:center;justify-content:center;gap:8px;margin:0;text-decoration:none;white-space:nowrap;font-family:inherit;font-weight:700;line-height:1.6;background:var(--card);color:var(--fg);border:2px solid var(--line);border-radius:10px;box-shadow:3px 3px 0 var(--sh);cursor:pointer;transition:transform .12s,box-shadow .12s,background-color .12s}
 a.tsx-link:hover{transform:translate(-1px,-1px);box-shadow:4px 4px 0 var(--sh)}
 a.tsx-link:active{transform:translate(3px,3px);box-shadow:0 0 0 var(--sh)}
+
+/* ===== Hamburger & sidebar navigasi ===== */
+.hb-overlay{position:fixed;inset:0;z-index:9000;background:rgba(22,19,15,.55);opacity:0;visibility:hidden;transition:opacity .25s ease,visibility 0s linear .25s;}
+.hb-overlay.open{opacity:1;visibility:visible;transition-delay:0s;}
+.hb-drawer{position:fixed;top:0;left:0;bottom:0;z-index:9001;width:290px;max-width:85vw;display:flex;flex-direction:column;background:var(--card);color:var(--fg);border-right:2px solid var(--line);box-shadow:6px 0 0 var(--sh);transform:translateX(-105%);transition:transform .28s cubic-bezier(.2,.8,.2,1);padding:max(16px,env(safe-area-inset-top,0px)) 0 max(16px,env(safe-area-inset-bottom,0px));}
+.hb-drawer.open{transform:translateX(0);}
+.hb-head{display:flex;align-items:center;gap:10px;padding:0 16px 16px;border-bottom:2px solid var(--line);margin-bottom:12px;}
+.hb-logo{flex:none;width:36px;height:36px;display:grid;place-items:center;background:var(--accent);color:var(--accent-fg);border:2px solid var(--line);border-radius:10px;}
+.hb-logo svg{width:18px;height:18px;}
+.hb-title{flex:1;min-width:0;display:flex;flex-direction:column;}
+.hb-title strong{font:800 15px var(--font-display);letter-spacing:-.01em;}
+.hb-title small{margin-top:1px;font:500 11px var(--font-body);color:var(--muted);}
+.hb-close{flex:none;width:34px;height:34px;padding:0;border-radius:50%;box-shadow:2px 2px 0 var(--sh);}
+.hb-close svg{width:16px;height:16px;}
+.hb-list{display:flex;flex-direction:column;gap:6px;padding:0 10px;overflow-y:auto;}
+.hb-item{display:flex;align-items:center;gap:12px;width:100%;padding:10px 12px;background:transparent;color:var(--fg);border:2px solid transparent;border-radius:12px;box-shadow:none;font:inherit;font-weight:700;text-align:left;text-decoration:none;cursor:pointer;transition:background-color .15s,border-color .15s,transform .15s;}
+.hb-item:hover,.hb-item:focus-visible{background:var(--paper);border-color:var(--line);transform:none;box-shadow:none;}
+.hb-item:active{transform:translate(1px,1px);}
+.hb-item-admin{margin-top:8px;border-top:2px dashed var(--line);border-radius:0;padding-top:16px;}
+.hb-ico{flex:none;width:34px;height:34px;display:grid;place-items:center;border-radius:50%;background:var(--paper);border:2px solid var(--line);}
+.hb-ico svg{width:17px;height:17px;}
+.hb-chip{margin-left:auto;padding:3px 9px;font:800 10.5px var(--font-mono);letter-spacing:.06em;background:var(--hl);color:#16130f;border:2px solid var(--line);border-radius:999px;}
+.hb-foot{margin:12px 16px 0;padding-top:12px;border-top:2px dashed var(--line);color:var(--muted);font:500 11.5px var(--font-body);}
+
+/* ===== Popup peringatan APK (tampil sekali per sesi) ===== */
+.apk-notice{position:fixed;inset:0;z-index:20000;display:grid;place-items:center;padding:20px;background:rgba(22,19,15,.68);}
+.apk-notice[hidden]{display:none;}
+.apk-notice-box{width:min(420px,100%);padding:22px;background:var(--card);color:var(--fg);border:2px solid var(--line);border-radius:20px;box-shadow:7px 7px 0 var(--sh);text-align:center;}
+.apk-notice-box h2{margin:0 0 12px;font:800 1.2rem var(--font-display);letter-spacing:-.02em;}
+.apk-notice-box p{margin:0 0 10px;font-size:14px;line-height:1.55;color:var(--muted);}
+.apk-notice-box p strong{color:var(--fg);}
+.apk-notice-btn{margin-top:10px;width:100%;background:var(--accent);color:var(--accent-fg);font-size:14px;padding:12px 16px;}
