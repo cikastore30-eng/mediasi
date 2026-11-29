@@ -44,10 +44,13 @@
 <!-- Popup peringatan: APK gratis -->
 <div id="apkNotice" class="apk-notice" role="dialog" aria-modal="true" aria-labelledby="apkNoticeTitle" hidden>
   <div class="apk-notice-box">
-    <h2 id="apkNoticeTitle">Sebelum Lanjut, Baca Dulu</h2>
-    <p>Semua APK di <strong>Mediaas</strong> ini <strong>100% gratis</strong> dan boleh diunduh siapa saja.</p>
-    <p>Bebas dipakai buat apa aja sesukamu — asal jangan diperjualbelikan, dan kalau dibagikan ulang, tetap sebut sumbernya dari Mediaas.</p>
-    <button type="button" id="apkNoticeClose" class="apk-notice-btn">Oke, Mengerti</button>
+    <button type="button" id="apkNoticeClose" class="apk-notice-x" aria-label="Tutup, lanjut ke beranda">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+    </button>
+    <span class="apk-notice-badge">100% GRATIS</span>
+    <h2 id="apkNoticeTitle">Santai, Semua di Sini Gratis</h2>
+    <p>Setiap APK di <strong>Mediaas</strong> bisa diunduh <strong>siapa aja, tanpa bayar sepeser pun</strong>.</p>
+    <p>Pakai sesukamu — cuma satu aturan: <strong>jangan dijual lagi</strong>. Mau dibagikan ke temen? Boleh banget, asal sebut sumbernya dari Mediaas ya.</p>
   </div>
 </div>
 <script>(function(){var n=document.getElementById('apkNotice'),b=document.getElementById('apkNoticeClose');if(!n||!b)return;var seen=0;try{seen=sessionStorage.getItem('apkNoticeSeen')}catch(e){}if(!seen){n.hidden=false;document.body.style.overflow='hidden';}b.addEventListener('click',function(){n.hidden=true;document.body.style.overflow='';try{sessionStorage.setItem('apkNoticeSeen','1')}catch(e){}});})();</script>
