@@ -601,3 +601,11 @@ body.st-lock{overflow:hidden}
 .rip-chip svg{width:18px;height:18px;flex:none}
 .rip-chip:hover:not(:disabled){transform:translate(-1px,-1px);box-shadow:4px 4px 0 var(--sh)}
 .rip-chip:active:not(:disabled){transform:translate(2px,2px);box-shadow:1px 1px 0 var(--sh)}
+
+/* ===== v4.1: scroll mulus + ketukan presisi ===== */
+.hb-drawer[data-settled] .hb-ind,.hb-ind{-webkit-backdrop-filter:none !important;backdrop-filter:none !important}
+.hb-list{-webkit-overflow-scrolling:touch;overscroll-behavior:contain;scroll-behavior:auto;contain:layout style}
+.hb-list .hb-item{-webkit-tap-highlight-color:transparent;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.hb-list .hb-item .hb-ico,.hb-list .hb-item span{pointer-events:none}
+.hb-ind{contain:layout paint;backface-visibility:hidden;transform-style:flat}
+.hb-list.lens .hb-ind{scale:1.05 1.12}
