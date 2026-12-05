@@ -622,3 +622,17 @@ body.st-lock{overflow:hidden}
 .hb-drawer.open .hb-list .hb-item:active{transform:none;transition:none !important}
 .hb-float{transition:opacity .2s ease,transform .22s cubic-bezier(.2,.8,.2,1),box-shadow .2s ease}
 .hb-float:active{transform:scale(1.05)}
+
+/* ===== v5: menu garis tiga versi standar (tanpa pil geser / zoom / pantulan) ===== */
+.hb-ind{display:none !important}
+.hb-list{overflow-y:auto;touch-action:pan-y !important;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;contain:none}
+.hb-drawer .hb-list .hb-item,
+.hb-drawer.open .hb-list .hb-item{opacity:1 !important;transform:none !important;transition:background-color .15s ease !important;border-radius:14px;-webkit-tap-highlight-color:transparent}
+.hb-list .hb-item.under{background:rgba(255,255,255,.1);box-shadow:inset 0 0 0 1px rgba(255,255,255,.14)}
+.hb-list .hb-item:active{background:rgba(255,255,255,.16)}
+.hb-list .hb-item.under .hb-ico{background:rgba(255,255,255,.16);border-color:rgba(255,255,255,.4)}
+@media (prefers-color-scheme: light){
+ .hb-list .hb-item.under{background:rgba(20,24,34,.07);box-shadow:inset 0 0 0 1px rgba(20,24,34,.12)}
+ .hb-list .hb-item:active{background:rgba(20,24,34,.12)}
+}
+.hb-float:active{transform:scale(.94)}
