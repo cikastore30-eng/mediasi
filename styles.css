@@ -589,8 +589,6 @@ body.st-lock{overflow:hidden}
 .hb-list .hb-item.under .hb-ico{background:rgba(255,255,255,.22);border-color:rgba(255,255,255,.5)}
 .hb-list .hb-item .hb-ico{transition:transform .42s cubic-bezier(.34,1.75,.5,1),background-color .25s ease}
 .hb-list.lens .hb-item.under .hb-ico{transform:scale(1.18)}
-.hb-list .hb-item span:not(.hb-ico):not(.hb-chip){display:inline-block;transform-origin:0 50%;transition:transform .42s cubic-bezier(.34,1.75,.5,1)}
-.hb-list.lens .hb-item.under span:not(.hb-ico):not(.hb-chip){transform:scale(1.07)}
 @media (prefers-color-scheme: dark){.hb-list .hb-item.under{color:#fff !important}}
 @media (prefers-reduced-motion: reduce){.hb-ind,.hb-list .hb-ico,.hb-list .hb-item span{transition:none !important}.hb-list.lens .hb-ind{scale:1 1}}
 
@@ -616,10 +614,10 @@ body.st-lock{overflow:hidden}
 .hb-drawer[data-settled]{-webkit-backdrop-filter:blur(16px) saturate(1.5) !important;backdrop-filter:blur(16px) saturate(1.5) !important}
 .hb-ind{transition:opacity .18s ease,scale .24s cubic-bezier(.2,.8,.2,1),box-shadow .24s ease,border-color .24s ease !important}
 .hb-list .hb-item .hb-ico{transition:transform .24s cubic-bezier(.2,.8,.2,1),background-color .2s ease}
-.hb-list .hb-item span:not(.hb-ico):not(.hb-chip){transition:transform .24s cubic-bezier(.2,.8,.2,1)}
+.hb-list .hb-item>span:not(.hb-ico):not(.hb-chip){transform-origin:0 50%;transition:transform .24s cubic-bezier(.2,.8,.2,1)}
 .hb-list.lens .hb-ind{scale:1.04 1.1}
 .hb-list.lens .hb-item.under .hb-ico{transform:scale(1.12)}
-.hb-list.lens .hb-item.under span:not(.hb-ico):not(.hb-chip){transform:scale(1.04)}
+.hb-list.lens .hb-item.under>span:not(.hb-ico):not(.hb-chip){transform:scale(1.04)}
 .hb-drawer.open .hb-list .hb-item{transition:opacity .22s ease calc(var(--i,0) * 14ms + 40ms),transform .3s cubic-bezier(.2,.8,.2,1) calc(var(--i,0) * 14ms + 40ms),color .2s ease !important}
 .hb-drawer.open .hb-list .hb-item:active{transform:none;transition:none !important}
 .hb-float{transition:opacity .2s ease,transform .22s cubic-bezier(.2,.8,.2,1),box-shadow .2s ease}
