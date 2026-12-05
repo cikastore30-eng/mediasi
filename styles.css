@@ -537,3 +537,67 @@ body.st-lock{overflow:hidden}
 .hb-list .hb-item:focus-visible{outline:2px solid color-mix(in srgb,var(--fg) 55%,transparent);outline-offset:-2px}
 .hb-drawer.open .hb-list .hb-item:active{transform:scale(.98);transition:transform .12s ease !important}
 .st-share-grid [hidden]{display:none}
+
+/* ===== v4: Liquid Glass hitam + efek zoom (lensa) saat menu ditekan/digeser ===== */
+:root{--lg-base:rgba(10,11,14,.80)}
+@media (prefers-color-scheme: light){:root{--lg-base:rgba(246,247,250,.76)}}
+
+/* tombol garis tiga pojok kanan atas: kaca hitam, tidak abu-abu */
+.hb-float{
+ color:#fff;
+ background:
+  radial-gradient(120% 90% at 22% 0%,rgba(255,255,255,.26),rgba(255,255,255,0) 52%),
+  linear-gradient(180deg,rgba(255,255,255,.10),rgba(255,255,255,0) 46%),
+  rgba(8,9,12,.78) !important;
+ -webkit-backdrop-filter:blur(16px) saturate(1.7);backdrop-filter:blur(16px) saturate(1.7);
+ border:1px solid rgba(255,255,255,.26) !important;
+ box-shadow:0 10px 26px rgba(0,0,0,.5),inset 0 1.5px 0 rgba(255,255,255,.42),inset 0 -1px 0 rgba(255,255,255,.08) !important;
+ transition:opacity .2s ease,transform .38s cubic-bezier(.34,1.7,.5,1),box-shadow .2s ease;
+}
+.hb-float svg{filter:drop-shadow(0 1px 2px rgba(0,0,0,.5))}
+.hb-float:active{transform:scale(1.12)}
+
+/* drawer: kaca hitam di mode gelap */
+@media (prefers-color-scheme: dark){
+ .hb-drawer{
+  background:radial-gradient(120% 70% at 12% -6%,rgba(255,255,255,.16),transparent 56%),linear-gradient(160deg,rgba(255,255,255,.07),rgba(255,255,255,.01) 46%,rgba(255,255,255,.04)),var(--lg-base) !important;
+  border-color:rgba(255,255,255,.2) !important;
+ }
+}
+
+/* pil geser: transparan glossy ala lensa, ikut "nge-zoom" saat ditekan */
+.hb-ind{
+ background:
+  linear-gradient(180deg,rgba(255,255,255,.26) 0,rgba(255,255,255,.05) 46%,rgba(255,255,255,.12) 100%) !important;
+ border:1px solid rgba(255,255,255,.5) !important;
+ box-shadow:0 8px 22px rgba(0,0,0,.34),inset 0 1.5px 0 rgba(255,255,255,.75),inset 0 -1.5px 3px rgba(255,255,255,.16),inset 0 0 16px rgba(255,255,255,.12) !important;
+ transform-origin:50% 50%;
+ scale:1 1;
+ transition:opacity .2s ease,scale .42s cubic-bezier(.34,1.75,.5,1),box-shadow .3s ease,border-color .3s ease !important;
+}
+@media (prefers-color-scheme: light){
+ .hb-ind{background:linear-gradient(180deg,rgba(255,255,255,.7) 0,rgba(255,255,255,.18) 50%,rgba(255,255,255,.4) 100%) !important;border-color:rgba(255,255,255,.9) !important;box-shadow:0 8px 22px rgba(30,34,44,.22),inset 0 1.5px 0 rgba(255,255,255,1),inset 0 -1.5px 3px rgba(255,255,255,.5),inset 0 0 0 1px rgba(60,66,78,.12) !important}
+}
+.hb-drawer[data-settled] .hb-ind{-webkit-backdrop-filter:blur(2px) saturate(2) brightness(1.22) !important;backdrop-filter:blur(2px) saturate(2) brightness(1.22) !important}
+.hb-list.lens .hb-ind{
+ scale:1.07 1.18;
+ border-color:rgba(255,255,255,.85) !important;
+ box-shadow:0 14px 34px rgba(0,0,0,.5),inset 0 2px 0 rgba(255,255,255,.95),inset 0 -2px 5px rgba(255,255,255,.28),inset 0 0 22px rgba(255,255,255,.2) !important;
+}
+.hb-list.lens .hb-ind::before{opacity:.95;height:38%}
+.hb-ind::before{transition:opacity .3s ease,height .3s ease}
+.hb-list .hb-item.under .hb-ico{background:rgba(255,255,255,.22);border-color:rgba(255,255,255,.5)}
+.hb-list .hb-item .hb-ico{transition:transform .42s cubic-bezier(.34,1.75,.5,1),background-color .25s ease}
+.hb-list.lens .hb-item.under .hb-ico{transform:scale(1.18)}
+.hb-list .hb-item span:not(.hb-ico):not(.hb-chip){display:inline-block;transform-origin:0 50%;transition:transform .42s cubic-bezier(.34,1.75,.5,1)}
+.hb-list.lens .hb-item.under span:not(.hb-ico):not(.hb-chip){transform:scale(1.07)}
+@media (prefers-color-scheme: dark){.hb-list .hb-item.under{color:#fff !important}}
+@media (prefers-reduced-motion: reduce){.hb-ind,.hb-list .hb-ico,.hb-list .hb-item span{transition:none !important}.hb-list.lens .hb-ind{scale:1 1}}
+
+/* api + tombol Cara Hindari Rip di sampingnya */
+.streak-row{display:flex;align-items:flex-start;flex-wrap:wrap;gap:10px;margin:0 0 14px}
+.streak-row .streak{margin:0}
+.rip-chip{align-self:stretch;display:inline-flex;align-items:center;gap:8px;padding:0 16px 0 12px;min-height:48px;font:800 13px var(--font-body);color:#fff;background:linear-gradient(135deg,#3b82f6,#1d4ed8);border:2px solid var(--line);border-radius:999px;box-shadow:3px 3px 0 var(--sh);-webkit-tap-highlight-color:transparent}
+.rip-chip svg{width:18px;height:18px;flex:none}
+.rip-chip:hover:not(:disabled){transform:translate(-1px,-1px);box-shadow:4px 4px 0 var(--sh)}
+.rip-chip:active:not(:disabled){transform:translate(2px,2px);box-shadow:1px 1px 0 var(--sh)}
