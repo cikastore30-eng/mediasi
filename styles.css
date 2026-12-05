@@ -609,3 +609,18 @@ body.st-lock{overflow:hidden}
 .hb-list .hb-item .hb-ico,.hb-list .hb-item span{pointer-events:none}
 .hb-ind{contain:layout paint;backface-visibility:hidden;transform-style:flat}
 .hb-list.lens .hb-ind{scale:1.05 1.12}
+
+/* ===== v4.2: tanpa efek ngenjot/pantul, semua gerak halus ===== */
+.hb-drawer{transition:transform .3s cubic-bezier(.2,.8,.2,1),opacity .18s ease,visibility 0s linear .3s !important}
+.hb-drawer.open{transition:transform .34s cubic-bezier(.2,.8,.2,1),opacity .18s ease,visibility 0s !important}
+.hb-drawer[data-settled]{-webkit-backdrop-filter:blur(16px) saturate(1.5) !important;backdrop-filter:blur(16px) saturate(1.5) !important}
+.hb-ind{transition:opacity .18s ease,scale .24s cubic-bezier(.2,.8,.2,1),box-shadow .24s ease,border-color .24s ease !important}
+.hb-list .hb-item .hb-ico{transition:transform .24s cubic-bezier(.2,.8,.2,1),background-color .2s ease}
+.hb-list .hb-item span:not(.hb-ico):not(.hb-chip){transition:transform .24s cubic-bezier(.2,.8,.2,1)}
+.hb-list.lens .hb-ind{scale:1.04 1.1}
+.hb-list.lens .hb-item.under .hb-ico{transform:scale(1.12)}
+.hb-list.lens .hb-item.under span:not(.hb-ico):not(.hb-chip){transform:scale(1.04)}
+.hb-drawer.open .hb-list .hb-item{transition:opacity .22s ease calc(var(--i,0) * 14ms + 40ms),transform .3s cubic-bezier(.2,.8,.2,1) calc(var(--i,0) * 14ms + 40ms),color .2s ease !important}
+.hb-drawer.open .hb-list .hb-item:active{transform:none;transition:none !important}
+.hb-float{transition:opacity .2s ease,transform .22s cubic-bezier(.2,.8,.2,1),box-shadow .2s ease}
+.hb-float:active{transform:scale(1.05)}
