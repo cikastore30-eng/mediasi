@@ -714,10 +714,10 @@ html[data-theme] .hb-drawer .hb-list .hb-item.under{color:var(--accent) !importa
 @media (prefers-reduced-motion:reduce){.hb-drawer,.hb-drawer.open{transition:none !important}}
 
 /* ---------- Tab samping PRODUK: ikon dekat teks, label dibaca dari bawah ke atas ---------- */
-.pd-edge{justify-content:center !important;flex-direction:column !important;padding:0 !important;gap:2px !important;}
-.pd-edge .pd-edge-ico{order:1;width:18px;height:18px;margin:0 !important;}
+.pd-edge{justify-content:center !important;flex-direction:column !important;padding:0 !important;gap:1px !important;}
+.pd-edge .pd-edge-ico{order:2;width:18px;height:18px;margin:0 !important;}
 .pd-edge .pd-edge-ico svg{width:15px;height:15px;}
-.pd-edge .pd-edge-t{order:2;writing-mode:vertical-rl;transform:rotate(180deg);font:800 8.5px/1 var(--font-body);letter-spacing:.13em;margin:0 !important;}
+.pd-edge .pd-edge-t{order:1;writing-mode:vertical-rl;transform:rotate(180deg);font:800 8.5px/1 var(--font-body);letter-spacing:.13em;margin:0 !important;}
 .pd-edge.pd-edge2 .pd-edge-t{font-size:7.8px;letter-spacing:.1em;}
 
 /* ---------- Halaman Produk & Harga: bersih, lembut, seperti aplikasi dompet digital ---------- */
