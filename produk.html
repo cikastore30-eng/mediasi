@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'none'; frame-src 'none';">
+<title>Produk &amp; Harga - Mediaas</title>
+<meta name="description" content="Dashboard produk dan daftar harga Mediaas: DarkVerse, CyberCrash, OTAX, Miyako, MANTA'x, dan SYAM.">
+<meta name="theme-color" content="#ff5a1f">
+<link rel="canonical" href="https://mediaas.site.web.id/produk.html">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap">
+<style>
+:root{--paper:#f3efe6;--card:#fffdf8;--fg:#16130f;--muted:#675f53;--line:#16130f;--sh:#16130f;--dot:rgba(22,19,15,.13);--accent:#ff5a1f;--accent-fg:#16130f;--hl:#ffd23f;--c1:#ffd23f;--c2:#ff7a59;--c3:#6fdcae;--c4:#6ec6ff;--c5:#c3a6ff;--c6:#ff9ecb;--font-display:"Plus Jakarta Sans","Segoe UI",system-ui,sans-serif;--font-body:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--font-mono:"JetBrains Mono",ui-monospace,Menlo,monospace;}
+@media (prefers-color-scheme:dark){:root{--paper:#17140f;--card:#221e18;--fg:#f4efe4;--muted:#aaa292;--line:#f4efe4;--sh:#000;--dot:rgba(244,239,228,.07);color-scheme:dark;}}
+*,*::before,*::after{box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
+html{scroll-behavior:auto;}
+body{margin:0;background-color:var(--paper);background-image:radial-gradient(var(--dot) 1.2px,transparent 1.2px);background-size:22px 22px;color:var(--fg);font-family:var(--font-body);line-height:1.5;min-height:100vh;}
+.pg{max-width:1080px;margin:0 auto;padding:max(18px,env(safe-area-inset-top,0px)) max(18px,env(safe-area-inset-right,0px)) calc(40px + env(safe-area-inset-bottom,0px)) max(18px,env(safe-area-inset-left,0px));}
+.bar{display:flex;align-items:center;gap:12px;padding-bottom:16px;border-bottom:2px solid var(--line);margin-bottom:22px;}
+.back{display:inline-flex;align-items:center;gap:8px;padding:9px 14px;background:var(--card);color:var(--fg);border:2px solid var(--line);border-radius:12px;box-shadow:3px 3px 0 var(--sh);font:800 13px var(--font-body);text-decoration:none;}
+.back:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--sh);}
+.back svg{width:16px;height:16px;}
+.bar-t{margin-left:auto;text-align:right;font:700 12px var(--font-mono);color:var(--muted);}
+.hero{display:grid;gap:16px;margin-bottom:22px;}
+.eyebrow{margin:0;font:700 12px var(--font-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);}
+h1{margin:0;font:800 clamp(30px,8vw,52px)/1.05 var(--font-display);letter-spacing:-.03em;}
+h1 mark{background:var(--hl);color:#16130f;padding:0 10px;border:2px solid var(--line);border-radius:10px;box-shadow:3px 3px 0 var(--sh);}
+.sub{margin:0;color:var(--muted);max-width:56ch;}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;}
+.stat{padding:12px 14px;background:var(--card);border:2px solid var(--line);border-radius:14px;box-shadow:3px 3px 0 var(--sh);}
+.stat b{display:block;font:800 clamp(18px,5vw,26px) var(--font-display);}
+.stat small{color:var(--muted);font-size:12px;font-weight:600;}
+.sw{position:sticky;top:max(10px,env(safe-area-inset-top,0px));z-index:20;margin:0 0 20px;}
+.glass{position:relative;display:flex;gap:2px;padding:6px;overflow-x:auto;scrollbar-width:none;border-radius:24px;background:color-mix(in srgb,var(--card) 55%,transparent);-webkit-backdrop-filter:blur(20px) saturate(1.8);backdrop-filter:blur(20px) saturate(1.8);border:1px solid color-mix(in srgb,var(--fg) 16%,transparent);box-shadow:0 12px 32px rgba(0,0,0,.2),inset 0 1px 0 rgba(255,255,255,.5);}
+.glass::-webkit-scrollbar{display:none;}
+.ind{position:absolute;top:6px;bottom:6px;left:0;width:0;border-radius:18px;background:linear-gradient(135deg,var(--accent),var(--c2));border:1px solid rgba(255,255,255,.45);box-shadow:0 6px 16px color-mix(in srgb,var(--accent) 50%,transparent),inset 0 1px 0 rgba(255,255,255,.55);transition:transform .55s cubic-bezier(.34,1.45,.5,1),width .45s cubic-bezier(.34,1.45,.5,1);will-change:transform;pointer-events:none;}
+.tab{position:relative;z-index:1;flex:none;margin:0;padding:11px 18px;background:none;border:0;border-radius:18px;color:var(--muted);font:800 14px var(--font-body);cursor:pointer;transition:color .3s;}
+.tab.on{color:var(--accent-fg);}
+.head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:10px;margin:0 0 14px;}
+.head h2{margin:0;font:800 clamp(24px,6vw,34px) var(--font-display);letter-spacing:-.02em;}
+.head p{margin:0;color:var(--muted);font-size:13px;}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:14px;}
+.tier{display:flex;flex-direction:column;padding:16px;background:var(--card);border:2px solid var(--line);border-top:8px solid var(--pd);border-radius:18px;box-shadow:4px 4px 0 var(--sh);}
+.tier h3{margin:0 0 4px;font:800 18px var(--font-display);}
+.tier .d{margin:0 0 12px;color:var(--muted);font-size:13px;flex:1;}
+.tier .none{flex:1;}
+.prices{display:flex;flex-wrap:wrap;gap:8px;}
+.price{flex:1 1 120px;display:flex;flex-direction:column;gap:1px;padding:9px 12px;background:var(--paper);color:var(--fg);text-decoration:none;border:2px solid var(--line);border-radius:12px;}
+.price small{font-size:11px;font-weight:700;color:var(--muted);}
+.price b{font:800 20px var(--font-display);}
+.price em{margin-top:4px;font:700 10.5px var(--font-mono);font-style:normal;color:var(--accent);text-transform:uppercase;letter-spacing:.04em;}
+.price:active{transform:translate(2px,2px);}
+.note{margin:26px 0 0;padding:14px 16px;border:2px dashed var(--line);border-radius:14px;color:var(--muted);font-size:13px;}
+.note a{color:var(--accent);font-weight:700;}
+@media (max-width:520px){.stats{gap:8px}.stat{padding:10px}.tab{padding:10px 14px}}
+</style>
+</head>
+<body>
+<div class="pg">
+  <header class="bar">
+    <a class="back" href="/" aria-label="Kembali ke Mediaas">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+      Mediaas
+    </a>
+    <span class="bar-t">DASHBOARD PRODUK</span>
+  </header>
+
+  <section class="hero" aria-label="Ringkasan">
+    <p class="eyebrow">Daftar harga resmi</p>
+    <h1>Pilih Produk,<br><mark>Pesan Cepat.</mark></h1>
+    <p class="sub">Pilih produk di bawah, lihat paket dan fiturnya, lalu klik harga untuk langsung pesan lewat WhatsApp.</p>
+    <div class="stats" id="stats"></div>
+  </section>
+
+  <div class="sw">
+    <div class="glass" id="glass" role="tablist" aria-label="Pilih produk">
+      <span class="ind" id="ind" aria-hidden="true"></span>
+    </div>
+  </div>
+
+  <section aria-live="polite">
+    <div class="head" id="head"></div>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <p class="note">Klik salah satu harga untuk membuka WhatsApp dengan pesan pesanan yang sudah terisi. Butuh tanya dulu? <a href="https://wa.me/6283874668619" target="_blank" rel="noopener noreferrer">Chat WhatsApp</a>.</p>
+</div>
+
+<script>
+(function () {
+  var WA = "https://wa.me/6283874668619";
+  var M = ["1 Bulan", "20K"], P = ["Permanen", "30K"];
+  var SG = "Bisa Pake Sender Global";
+  var PRODUCTS = [
+    { name: "DarkVerse", tiers: [
+      { r: "Member", p: [M, P] },
+      { r: "Reseller", p: [["Permanen", "100K"]], d: "Creat Member" },
+      { r: "Owner", p: [["Permanen", "150K"]], d: "Creat Member & Reseller" }
+    ] },
+    { name: "CyberCrash", tiers: [
+      { r: "Member", p: [M, P] },
+      { r: "Reseller", p: [["Permanen", "100K"]], d: "Creat Member" },
+      { r: "VIP", p: [["Permanen", "120K"]], d: "Join Murband WhatsApp Private" },
+      { r: "Admin", p: [["Permanen", "140K"]], d: "Admin Grup & Join Murband Private" },
+      { r: "Owner", p: [["Permanen", "150K"]], d: "Creat Member Reseller VIP & Admin" },
+      { r: "CEO", p: [["Permanen", "170K"]], d: "Creat Member Reseller VIP Admin & Admin Grup" }
+    ] },
+    { name: "OTAX", tiers: [
+      { r: "Member", p: [M, P], d: SG },
+      { r: "VIP", p: [["Permanen", "80K"]], d: SG },
+      { r: "Reseller", p: [["Permanen", "90K"]], d: "Creat Member & " + SG },
+      { r: "Admin", p: [["Permanen", "100K"]], d: "Creat Member VIP Reseller & " + SG },
+      { r: "PT OTAX", p: [["Permanen", "120K"]], d: "Creat Member VIP Reseller Admin & " + SG },
+      { r: "Owner", p: [["Permanen", "150K"]], d: "Creat Member VIP Reseller Admin PT TK & " + SG }
+    ] },
+    { name: "Miyako", tiers: [
+      { r: "Member", p: [M, P] },
+      { r: "Reseller", p: [["Permanen", "100K"]], d: "Creat Member" },
+      { r: "VIP", p: [["Permanen", "105K"]], d: SG },
+      { r: "Admin", p: [["Permanen", "120K"]], d: "Creat Member Reseller & " + SG },
+      { r: "Partner", p: [["Permanen", "130K"]], d: "Creat Member Reseller VIP Admin & " + SG },
+      { r: "Owner", p: [["Permanen", "150K"]], d: "Creat Member Reseller VIP Admin Partner & " + SG }
+    ] },
+    { name: "MANTA'x", tiers: [
+      { r: "Member", p: [M, P] },
+      { r: "Reseller", p: [["Permanen", "100K"]], d: "Creat Member" },
+      { r: "Owner", p: [["Permanen", "150K"]], d: "Creat Member Reseller & " + SG }
+    ] },
+    { name: "SYAM", tiers: [
+      { r: "Member", p: [["1 Bulan", "10K"], ["Permanen", "20K"]] },
+      { r: "Reseller", p: [["Permanen", "35K"]], d: "Jualan Creat Member" },
+      { r: "VIP", p: [["Permanen", "50K"]], d: SG },
+      { r: "Admin", p: [["Permanen", "77K"]], d: "Jualan Creat Member Reseller & " + SG },
+      { r: "Owner", p: [["Permanen", "90K"]], d: "Jualan Creat Member Reseller VIP Admin Partner & " + SG }
+    ] }
+  ];
+  var TONES = ["var(--c2)", "var(--c4)", "var(--c3)", "var(--c5)", "var(--c6)", "var(--c1)"];
+  var sel = 0;
+  var glass = document.getElementById("glass"), ind = document.getElementById("ind");
+  var grid = document.getElementById("grid"), head = document.getElementById("head"), stats = document.getElementById("stats");
+
+  function esc(s) {
+    return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+  function num(k) { return parseInt(String(k).replace(/\D/g, ""), 10) || 0; }
+  function range(prod) {
+    var all = [];
+    prod.tiers.forEach(function (t) { t.p.forEach(function (x) { all.push(num(x[1])); }); });
+    return { min: Math.min.apply(null, all), max: Math.max.apply(null, all) };
+  }
+  function buy(prod, t, x) {
+    return WA + "?text=" + encodeURIComponent("Halo Cika, mau beli " + prod.name + " - " + t.r + " " + x[0] + " (Rp " + x[1] + ")");
+  }
+
+  var gMin = Math.min.apply(null, PRODUCTS.map(function (p) { return range(p).min; }));
+  var pk = PRODUCTS.reduce(function (n, p) { return n + p.tiers.length; }, 0);
+  stats.innerHTML =
+    '<div class="stat"><b>' + PRODUCTS.length + '</b><small>Produk</small></div>' +
+    '<div class="stat"><b>' + pk + '</b><small>Jenis paket</small></div>' +
+    '<div class="stat"><b>Rp ' + gMin + 'K</b><small>Harga mulai</small></div>';
+
+  PRODUCTS.forEach(function (p, i) {
+    var b = document.createElement("button");
+    b.type = "button"; b.className = "tab"; b.setAttribute("role", "tab"); b.textContent = p.name;
+    b.addEventListener("click", function () { sel = i; render(); });
+    glass.appendChild(b);
+  });
+  var tabs = Array.prototype.slice.call(glass.querySelectorAll(".tab"));
+
+  function moveInd(smooth) {
+    var t = tabs[sel];
+    if (!t) return;
+    if (!smooth) ind.style.transition = "none";
+    ind.style.width = t.offsetWidth + "px";
+    ind.style.transform = "translateX(" + t.offsetLeft + "px)";
+    if (!smooth) { void ind.offsetWidth; ind.style.transition = ""; }
+    var l = t.offsetLeft - (glass.clientWidth - t.offsetWidth) / 2;
+    glass.scrollTo({ left: l });
+  }
+  function render() {
+    var prod = PRODUCTS[sel], r = range(prod);
+    tabs.forEach(function (t, i) {
+      t.classList.toggle("on", i === sel);
+      t.setAttribute("aria-selected", i === sel ? "true" : "false");
+    });
+    head.innerHTML = '<h2>' + esc(prod.name) + '</h2><p>' + prod.tiers.length + ' paket &middot; Rp ' + r.min + 'K sampai Rp ' + r.max + 'K</p>';
+    var tone = TONES[sel % TONES.length];
+    grid.innerHTML = prod.tiers.map(function (t) {
+      var prices = t.p.map(function (x) {
+        return '<a class="price" href="' + buy(prod, t, x) + '" target="_blank" rel="noopener noreferrer"><small>' + esc(x[0]) + '</small><b>Rp ' + esc(x[1]) + '</b><em>Pesan &rarr;</em></a>';
+      }).join("");
+      return '<article class="tier" style="--pd:' + tone + '"><h3>' + esc(t.r) + '</h3>' +
+        (t.d ? '<p class="d">' + esc(t.d) + '</p>' : '<span class="none"></span>') +
+        '<div class="prices">' + prices + '</div></article>';
+    }).join("");
+    moveInd(true);
+  }
+  render();
+  moveInd(false);
+  window.addEventListener("resize", function () { moveInd(false); });
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { moveInd(false); });
+})();
+</script>
+</body>
+</html>
