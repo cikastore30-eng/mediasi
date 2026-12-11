@@ -713,12 +713,12 @@ html[data-theme] .hb-drawer .hb-list .hb-item.under{color:var(--accent) !importa
 .hb-drawer[data-dense] .hb-list .hb-ico{width:22px !important;height:22px !important;}
 @media (prefers-reduced-motion:reduce){.hb-drawer,.hb-drawer.open{transition:none !important}}
 
-/* ---------- Tab samping PRODUK: teks di atas, ikon keranjang di bawah ---------- */
-.pd-edge{justify-content:center !important;padding:0 !important;gap:7px !important;}
-.pd-edge .pd-edge-t{order:1;font:800 8.5px/1 var(--font-body);letter-spacing:.18em;}
-.pd-edge .pd-edge-ico{order:2;width:18px;height:18px;}
+/* ---------- Tab samping PRODUK: ikon dekat teks, label dibaca dari bawah ke atas ---------- */
+.pd-edge{justify-content:center !important;flex-direction:column !important;padding:0 !important;gap:2px !important;}
+.pd-edge .pd-edge-ico{order:1;width:18px;height:18px;margin:0 !important;}
 .pd-edge .pd-edge-ico svg{width:15px;height:15px;}
-.pd-edge.pd-edge2 .pd-edge-t{font-size:7.8px;letter-spacing:.12em;}
+.pd-edge .pd-edge-t{order:2;writing-mode:vertical-rl;transform:rotate(180deg);font:800 8.5px/1 var(--font-body);letter-spacing:.13em;margin:0 !important;}
+.pd-edge.pd-edge2 .pd-edge-t{font-size:7.8px;letter-spacing:.1em;}
 
 /* ---------- Halaman Produk & Harga: bersih, lembut, seperti aplikasi dompet digital ---------- */
 .pd-page .pd-logo,.dn-page .pd-logo,.ft-page .pd-logo{border:0;box-shadow:var(--soft);border-radius:14px;}
@@ -759,7 +759,7 @@ html[data-theme] .hb-drawer .hb-list .hb-item.under{color:var(--accent) !importa
 html:not([data-theme]) .pd-page .pd-price em{color:#16130f;}
 .pd-page .pd-price:active{transform:scale(.98);}
 
-/* ---------- Donasi (QRIS) ---------- */
+/* ---------- Beri Dukungan (QRIS) ---------- */
 .dn-card{max-width:520px;margin:0 auto;padding:20px;background:var(--card);border:1px solid var(--hair);border-radius:24px;box-shadow:var(--soft);}
 .dn-lead{margin:0 0 16px;color:var(--muted);font-size:14px;line-height:1.6;}
 .dn-qr{margin:0 auto 16px;max-width:380px;padding:10px;background:#fff;border-radius:18px;box-shadow:0 0 0 1px rgba(0,0,0,.06),0 10px 30px rgba(0,0,0,.12);}
