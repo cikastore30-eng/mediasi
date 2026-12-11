@@ -735,12 +735,12 @@ html[data-theme] .hb-drawer .hb-list .hb-item.under{color:var(--accent) !importa
 .pd-chip-n{display:block;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-align:center;}
 .pd-chip-i{width:42px;height:42px;display:grid;place-items:center;border-radius:14px;color:var(--fg);background:color-mix(in srgb,var(--pd) 30%,var(--card));transition:background-color .15s;}
 .pd-chip-i svg{width:21px;height:21px;}
-.pd-page .pd-chip.on{border:1.5px solid var(--accent);background:color-mix(in srgb,var(--accent) 7%,var(--card));color:var(--fg);transform:none;box-shadow:var(--soft);}
+.pd-page .pd-chip.on{border:1.5px solid var(--pd);background:color-mix(in srgb,var(--pd) 10%,var(--card));color:var(--fg);transform:none;box-shadow:var(--soft);}
 .pd-page .pd-chip.on .pd-chip-i{background:var(--pd);color:#16130f;}
 .pd-page .pd-hero{
  border:0;border-radius:22px;padding:20px 20px 18px;color:#fff;
- background:radial-gradient(120% 140% at 100% 0%,rgba(255,255,255,.22),transparent 55%),linear-gradient(135deg,var(--accent),color-mix(in srgb,var(--accent) 55%,#1a1030));
- box-shadow:0 14px 34px color-mix(in srgb,var(--accent) 32%,transparent);
+ background:radial-gradient(120% 140% at 100% 0%,rgba(255,255,255,.22),transparent 55%),linear-gradient(135deg,var(--pd),color-mix(in srgb,var(--pd) 55%,#1a1030));
+ box-shadow:0 14px 34px color-mix(in srgb,var(--pd) 32%,transparent);
 }
 .pd-page .pd-hero h2{font:800 clamp(24px,6.5vw,32px)/1.1 var(--font-display);}
 .pd-page .pd-hero p{opacity:.92;font-weight:600;}
