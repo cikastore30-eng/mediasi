@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'none'; frame-src 'none';">
 <title>Produk &amp; Harga - Mediaas</title>
-<meta name="description" content="Dashboard produk dan daftar harga Mediaas: DarkVerse, CyberCrash, OTAX, Miyako, MANTA'x, dan SYAM.">
+<meta name="description" content="Dashboard produk dan daftar harga Mediaas: DarkVerse, CyberCrash, OTAX, Miyako, MANTA'X, dan SYAM.">
 <meta name="theme-color" content="#ff5a1f">
 <link rel="canonical" href="https://mediaas.site.web.id/produk.html">
 <link rel="icon" href="/favicon.ico" sizes="any">
@@ -38,11 +38,11 @@ h1 mark{background:var(--hl);color:#16130f;padding:0 10px;border:2px solid var(-
 .sw{position:sticky;top:max(10px,env(safe-area-inset-top,0px));z-index:20;margin:0 0 20px;}
 .glass{position:relative;display:flex;gap:2px;padding:6px;overflow-x:auto;scrollbar-width:none;border-radius:24px;background:color-mix(in srgb,var(--card) 55%,transparent);-webkit-backdrop-filter:blur(20px) saturate(1.8);backdrop-filter:blur(20px) saturate(1.8);border:1px solid color-mix(in srgb,var(--fg) 16%,transparent);box-shadow:0 12px 32px rgba(0,0,0,.2),inset 0 1px 0 rgba(255,255,255,.5);}
 .glass::-webkit-scrollbar{display:none;}
-.ind{position:absolute;top:6px;bottom:6px;left:0;width:0;border-radius:18px;background:linear-gradient(135deg,var(--accent),var(--c2));border:1px solid rgba(255,255,255,.45);box-shadow:0 6px 16px color-mix(in srgb,var(--accent) 50%,transparent),inset 0 1px 0 rgba(255,255,255,.55);transition:transform .55s cubic-bezier(.34,1.45,.5,1),width .45s cubic-bezier(.34,1.45,.5,1);will-change:transform;pointer-events:none;}
+.ind{position:absolute;top:6px;bottom:6px;left:0;width:0;border-radius:18px;background:linear-gradient(135deg,var(--tab-tone,var(--accent)),color-mix(in srgb,var(--tab-tone,var(--accent)) 68%,white));border:1px solid rgba(255,255,255,.45);box-shadow:0 6px 16px color-mix(in srgb,var(--tab-tone,var(--accent)) 50%,transparent),inset 0 1px 0 rgba(255,255,255,.55);transition:transform .55s cubic-bezier(.34,1.45,.5,1),width .45s cubic-bezier(.34,1.45,.5,1);will-change:transform;pointer-events:none;}
 .tab{position:relative;z-index:1;flex:none;margin:0;padding:11px 18px;background:none;border:0;border-radius:18px;color:var(--muted);font:800 14px var(--font-body);cursor:pointer;transition:color .3s;}
-.tab.on{color:var(--accent-fg);}
+.tab.on{color:#16130f;background:var(--tab-tone,var(--accent));box-shadow:0 5px 14px color-mix(in srgb,var(--tab-tone,var(--accent)) 38%,transparent);}
 .head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:10px;margin:0 0 14px;}
-.head h2{margin:0;font:800 clamp(24px,6vw,34px) var(--font-display);letter-spacing:-.02em;}
+.head h2{margin:0;font:800 clamp(24px,6vw,34px) var(--font-display);letter-spacing:-.02em;color:var(--active-tone,var(--fg));}
 .head p{margin:0;color:var(--muted);font-size:13px;}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:14px;}
 .tier{display:flex;flex-direction:column;padding:16px;background:var(--card);border:2px solid var(--line);border-top:8px solid var(--pd);border-radius:18px;box-shadow:4px 4px 0 var(--sh);}
@@ -126,7 +126,7 @@ h1 mark{background:var(--hl);color:#16130f;padding:0 10px;border:2px solid var(-
       { r: "Partner", p: [["Permanen", "130K"]], d: "Creat Member Reseller VIP Admin & " + SG },
       { r: "Owner", p: [["Permanen", "150K"]], d: "Creat Member Reseller VIP Admin Partner & " + SG }
     ] },
-    { name: "MANTA'x", tiers: [
+    { name: "MANTA'X", tiers: [
       { r: "Member", p: [M, P] },
       { r: "Reseller", p: [["Permanen", "100K"]], d: "Creat Member" },
       { r: "Owner", p: [["Permanen", "150K"]], d: "Creat Member Reseller & " + SG }
@@ -139,7 +139,7 @@ h1 mark{background:var(--hl);color:#16130f;padding:0 10px;border:2px solid var(-
       { r: "Owner", p: [["Permanen", "90K"]], d: "Jualan Creat Member Reseller VIP Admin Partner & " + SG }
     ] }
   ];
-  var TONES = ["var(--c2)", "var(--c4)", "var(--c3)", "var(--c5)", "var(--c6)", "var(--c1)"];
+  var TONES = ["#ff7a59", "#4da3ff", "#42c98a", "#a985ff", "#f27db7", "#f0c928"];
   var sel = 0;
   var glass = document.getElementById("glass"), ind = document.getElementById("ind");
   var grid = document.getElementById("grid"), head = document.getElementById("head"), stats = document.getElementById("stats");
@@ -176,6 +176,8 @@ h1 mark{background:var(--hl);color:#16130f;padding:0 10px;border:2px solid var(-
 
   function moveInd(smooth) {
     var t = tabs[sel];
+    glass.style.setProperty("--tab-tone", TONES[sel % TONES.length]);
+    document.documentElement.style.setProperty("--active-tone", TONES[sel % TONES.length]);
     if (!t) return;
     if (!smooth) ind.style.transition = "none";
     ind.style.width = t.offsetWidth + "px";
