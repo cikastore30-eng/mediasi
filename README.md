@@ -43,6 +43,6 @@ CATATAN KEAMANAN: GitHub Pages adalah hosting statis. Selama browser mengakses G
 
 ## 6. Update v8
 - Alamat tiap menu: /Smart-Link, /Produk, /Download-TikTok, /Waktu-Sholat, /Anti-Rip, /Sensor-Foto,
-  /Statistik, /Beri-Dukungan, /Group, /Tutor-VIP, /Admin. Folder-folder ini WAJIB ikut di-upload, begitu juga 404.html.
+  /Statistik, /Beri-Dukungan, /Group, /Tutor-VIP, /Admin. Halaman-halaman tersebut dirender oleh `app.js` (bukan folder terpisah). Upload `index.html`, `app.js`, `styles.css`, `404.html`, dan aset terkait bersama-sama.
 - Beri Dukungan: ganti file `qris.jpg` di folder utama dengan QRIS milikmu (nama file harus sama).
 - Bahasa ID/EN: tombol globe di header dan di dalam menu garis tiga.
