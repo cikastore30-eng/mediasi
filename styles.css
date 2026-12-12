@@ -713,11 +713,11 @@ html[data-theme] .hb-drawer .hb-list .hb-item.under{color:var(--accent) !importa
 .hb-drawer[data-dense] .hb-list .hb-ico{width:22px !important;height:22px !important;}
 @media (prefers-reduced-motion:reduce){.hb-drawer,.hb-drawer.open{transition:none !important}}
 
-/* ---------- Tab samping PRODUK: ikon dekat teks, label dibaca dari bawah ke atas ---------- */
-.pd-edge{justify-content:center !important;flex-direction:column !important;padding:0 !important;gap:1px !important;}
-.pd-edge .pd-edge-ico{order:2;width:18px;height:18px;margin:0 !important;}
-.pd-edge .pd-edge-ico svg{width:15px;height:15px;}
+/* ---------- Tab samping PRODUK: ikon tepat di bawah label, seperti referensi ---------- */
+.pd-edge{justify-content:center !important;align-items:center !important;flex-direction:column !important;padding:0 !important;gap:5px !important;}
 .pd-edge .pd-edge-t{order:1;writing-mode:vertical-rl;transform:rotate(180deg);font:800 8.5px/1 var(--font-body);letter-spacing:.13em;margin:0 !important;}
+.pd-edge .pd-edge-ico{order:2;width:18px;height:18px;margin:0 !important;align-self:center;display:grid;place-items:center;}
+.pd-edge .pd-edge-ico svg{width:15px;height:15px;display:block;}
 .pd-edge.pd-edge2 .pd-edge-t{font-size:7.8px;letter-spacing:.1em;}
 
 /* ---------- Halaman Produk & Harga: bersih, lembut, seperti aplikasi dompet digital ---------- */
