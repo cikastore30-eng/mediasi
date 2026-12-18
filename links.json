@@ -1,6 +1,15 @@
 {
   "links": [
     {
+      "id": "d27a929e-cef6-4532-a435-7c3dad62c114",
+      "name": "AUVALYS V5.0.5",
+      "url": "https://www.mediafire.com/file/lzu283g9ko7b6t7/Auvalys-5.0.5.apk/file",
+      "note": "Update dari versi 5.0.2 menjadi versi 5.0.5 penambahan menu berbicara dengan bot mengetahui lagu yang anda suka",
+      "review": "",
+      "icon": "",
+      "createdAt": 1797607870989
+    },
+    {
       "id": "bef60a4a-bd85-4fe9-b391-be17d83667bd",
       "name": "AUVALYS V5.0.2",
       "url": "https://www.mediafire.com/file/76xl09x2wcmlhth/Auvalys-5.0.2.apk/file",
