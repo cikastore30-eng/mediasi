@@ -836,3 +836,13 @@ html:not([data-theme]) .pd-page .pd-price em{color:#16130f;}
 .apk2-sup b{color:var(--hl)}
 .apk2-go{flex:none;padding:10px 12px;border:2px solid var(--line);border-radius:12px;background:var(--hl);color:#16130f;font:800 13px var(--font-display);cursor:pointer}
 .apk2-thx{margin:14px 0 8px;text-align:center;font-style:italic}
+
+.apk-notice-box{padding:24px 18px 16px}
+.apk-notice-box p{margin:0 0 8px}
+.apk2-top>svg{width:52px;height:52px}
+.apk-notice-box .apk2-top h2{font-size:1.1rem}
+.apk2-rows{margin:8px 0}
+.apk2-row{padding:6px 10px}
+.apk2-ic{width:32px;height:32px}
+.apk2-sup{padding:10px}
+
