@@ -846,3 +846,7 @@ html:not([data-theme]) .pd-page .pd-price em{color:#16130f;}
 .apk2-ic{width:32px;height:32px}
 .apk2-sup{padding:10px}
 
+
+.apk2-sup{flex-direction:column;align-items:stretch;gap:10px}
+.apk2-sup .apk2-go{width:100%;padding:11px}
+.apk2-thx{margin:10px 0 0;font-size:12.5px}
