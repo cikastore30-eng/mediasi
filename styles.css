@@ -924,3 +924,5 @@ html:not([data-theme]) .pd-page .pd-price em{color:#16130f;}
 .fh-sw{color:#2BF68D}
 #cdCv{display:block;width:100%;height:auto;margin-top:12px;border:2px solid var(--line);border-radius:12px;background:#000;touch-action:none;cursor:crosshair}
 #cdSz{width:100%;accent-color:#2BF68D}
+
+.fh-page .pd-logo{color:#000}
