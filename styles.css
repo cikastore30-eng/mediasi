@@ -850,3 +850,30 @@ html:not([data-theme]) .pd-page .pd-price em{color:#16130f;}
 .apk2-sup{flex-direction:column;align-items:stretch;gap:10px}
 .apk2-sup .apk2-go{width:100%;padding:11px}
 .apk2-thx{margin:10px 0 0;font-size:12.5px}
+
+.fh-page{--g:#2BF68D}
+.fh-btn{background:var(--g)!important;color:#0b1f14!important;font-weight:800;margin-top:10px}
+.fh-btn[disabled]{opacity:.5}
+.fh-t{position:relative;display:inline-block}
+.fh-sq{position:absolute;left:0;right:0;bottom:-8px;width:100%;height:10px}
+.fh-meta,.fh-msg{margin:10px 0 0;font-size:13px;color:var(--muted)}
+.fh-msg.bad{color:#ff6b6b}
+.fh-lbl{display:block;margin:14px 0 6px;font:700 12px var(--font-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.fh-lbl b{color:var(--g)}
+.fh-seg{display:flex;gap:8px}
+.fh-seg button,.fh-opts button{border:2px solid var(--line);border-radius:12px;background:transparent;color:var(--fg);font:700 14px var(--font-display);padding:10px;cursor:pointer}
+.fh-seg button{flex:1}
+.fh-seg .on,.fh-opts .on{border-color:var(--g);box-shadow:0 0 0 1px var(--g) inset;color:var(--g)}
+.fh-opts{display:grid;gap:8px}
+.fh-opts button{text-align:left}
+.fh-opts b{display:block}.fh-opts small{display:block;margin-top:2px;font-weight:500;color:var(--muted)}
+#fhAmt{width:100%;accent-color:var(--g)}
+.fh-sel{width:100%;padding:11px;border:2px solid var(--line);border-radius:12px;background:var(--card);color:var(--fg);font:600 14px var(--font-display)}
+.fh-info{margin:12px 0 0;padding-left:18px;font-size:12.5px;line-height:1.55;color:var(--muted)}
+#fhOut{display:block;max-width:100%;height:auto;margin-top:12px;border:2px solid var(--line);border-radius:12px}
+.fh-vid{display:block;width:100%;margin-top:12px;border-radius:12px;background:#000}
+.fh-bar{height:8px;margin-top:12px;border-radius:99px;background:var(--line);overflow:hidden}
+.fh-bar i{display:block;height:100%;width:0;background:var(--g)}
+.fh-a{display:block;text-align:center;text-decoration:none;box-sizing:border-box}
+.fh-page [hidden]{display:none!important}
+.fh-page .pd-logo{color:var(--g)}
