@@ -910,3 +910,17 @@ html:not([data-theme]) .pd-page .pd-price em{color:#16130f;}
 .fh-badge{display:block;width:fit-content;margin:7px 0 0;font-weight:700}
 .fh-badge.warn{background:rgba(255,176,32,.16);color:#ffb020}
 .fh-lbl{text-transform:none;letter-spacing:0;font:600 13px var(--font-display)}
+
+/* ===== samakan dengan tema Mediaas ===== */
+.fh-page{--g:var(--hl)}
+.fh-page .pd-logo{color:var(--hl)}
+.fh-btn{background:var(--accent);color:var(--accent-fg);border:2px solid var(--line);box-shadow:3px 3px 0 var(--sh);font-family:var(--font-display)}
+.fh-btn.alt{background:transparent;color:var(--fg);box-shadow:none}
+.fh-badge{background:rgba(255,210,63,.15)}
+.fh-seg .on{background:rgba(255,210,63,.10)}
+.fh-ok,.fh-zbar span,.fh-steps b{color:var(--hl)}
+.fh-line{background:var(--hl)}
+.fh-row{display:flex;gap:8px}.fh-row .fh-btn{flex:1}
+.fh-sw{color:#2BF68D}
+#cdCv{display:block;width:100%;height:auto;margin-top:12px;border:2px solid var(--line);border-radius:12px;background:#000;touch-action:none;cursor:crosshair}
+#cdSz{width:100%;accent-color:#2BF68D}
