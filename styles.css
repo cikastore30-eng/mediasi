@@ -926,29 +926,3 @@ html:not([data-theme]) .pd-page .pd-price em{color:#16130f;}
 #cdSz{width:100%;accent-color:#2BF68D}
 
 .fh-page .pd-logo{color:#000}
-
-/* ===== Glass + Tilt 3D + Sparkle (semua menu Mediaas) ===== */
-:root{--gl:color-mix(in srgb,var(--card) 88%,transparent)}
-html::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(40% 26% at 10% 6%,rgba(255,90,31,.14),transparent 70%),radial-gradient(34% 24% at 94% 40%,rgba(255,210,63,.10),transparent 70%)}
-.apk-notice-box,.dn-card,.ft-box,.pd-tier,.rip-card,.st-card,.st-sheet,.ts-panel,.tt-box,.tv-entry,a.tv-entry,.streak,.card{background:radial-gradient(circle at var(--mx,50%) var(--my,0%),rgba(255,255,255,var(--ga,0)),transparent 48%),linear-gradient(#fff,#fff) calc(100% - 17px) 10px/2px 22px no-repeat,linear-gradient(#fff,#fff) calc(100% - 27px) 20px/22px 2px no-repeat,radial-gradient(circle at calc(100% - 16px) 21px,rgba(255,255,255,.95),rgba(255,255,255,0) 11px),linear-gradient(180deg,rgba(255,255,255,.12),rgba(255,255,255,0) 40%),var(--gl)!important;-webkit-backdrop-filter:blur(10px) saturate(150%);backdrop-filter:blur(10px) saturate(150%);border-color:color-mix(in srgb,var(--line) 40%,rgba(255,255,255,.45))!important;box-shadow:0 8px 22px rgba(0,0,0,.22),inset 0 1px 0 rgba(255,255,255,.45),inset 0 0 0 1px rgba(255,255,255,.08)!important}
-.apk-notice-box{background:radial-gradient(circle at var(--mx,50%) var(--my,0%),rgba(255,255,255,var(--ga,0)),transparent 48%),linear-gradient(#fff,#fff) calc(100% - 17px) 10px/2px 22px no-repeat,linear-gradient(#fff,#fff) calc(100% - 27px) 20px/22px 2px no-repeat,radial-gradient(circle at calc(100% - 16px) 21px,rgba(255,255,255,.95),rgba(255,255,255,0) 11px),linear-gradient(var(--hl),var(--hl)) top/100% 8px no-repeat,linear-gradient(180deg,rgba(255,255,255,.12),rgba(255,255,255,0) 40%),color-mix(in srgb,var(--card) 95%,transparent)!important}
-.card:nth-child(odd){transform:perspective(900px) rotateY(-2deg) rotateX(.8deg)}
-.card:nth-child(even){transform:perspective(900px) rotateY(2deg) rotateX(.8deg)}
-.dn-card,.pd-tier,.rip-card,.st-card,.tt-box{transform:perspective(900px) rotateY(-1.5deg) rotateX(.6deg)}
-.apk-notice-box,.card,.dn-card,.pd-tier,.rip-card,.tt-box,.st-card{transition:transform .18s ease-out}
-.fh-seg,.fh-note,.fh-opt,.fh-drop{-webkit-backdrop-filter:none;backdrop-filter:none}
-@media(prefers-reduced-motion:reduce){.apk-notice-box,.card,.dn-card,.pd-tier,.rip-card,.tt-box,.st-card{transition:none}}
-
-/* ===== Sholat: ringan & teks jelas ===== */
-.sh-page .sh-next,.sh-page .sh-card{--bl:linear-gradient(145deg,rgba(40,112,184,.97),rgba(18,56,112,.96));-webkit-backdrop-filter:none!important;backdrop-filter:none!important;text-shadow:0 1px 1px rgba(0,25,60,.45);transition:none;will-change:auto;-webkit-font-smoothing:antialiased}
-.sh-page .sh-card.now{--bl:linear-gradient(145deg,#ffe066,#ffb703)}
-.sh-page .sh-next{transform:perspective(1000px) rotateY(-4deg) rotateX(2deg)}
-.sh-page .sh-card:nth-child(odd){transform:perspective(900px) rotateY(-3deg)}
-.sh-page .sh-card:nth-child(even){transform:perspective(900px) rotateY(3deg)}
-.sh-page .sh-card span{font-size:15px;font-weight:800}
-.sh-page .sh-card b{font-size:30px;letter-spacing:0}
-.sh-page .sh-card em{font-size:12px}
-.sh-page .sh-next small{font-size:14px}
-.sh-page .sh-next span{font-size:15px}
-.sh-page .sh-card.now::after{content:"";position:absolute;top:-8px;right:6px;width:26px;height:26px;pointer-events:none;background:linear-gradient(#fff,#fff) center/2px 100% no-repeat,linear-gradient(#fff,#fff) center/100% 2px no-repeat;animation:kilau 2.6s ease-in-out infinite}
-@media(prefers-reduced-motion:reduce){.sh-page .sh-next::after,.sh-page .sh-card.now::after{animation:none}}
