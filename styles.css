@@ -927,33 +927,17 @@ html:not([data-theme]) .pd-page .pd-price em{color:#16130f;}
 
 .fh-page .pd-logo{color:#000}
 
-/* ===== Glass jernih + Tilt (tema Mediaas) ===== */
+/* ===== Glass + Tilt 3D + Sparkle (semua menu Mediaas) ===== */
 :root{--gl:color-mix(in srgb,var(--card) 88%,transparent)}
 html::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(40% 26% at 10% 6%,rgba(255,90,31,.14),transparent 70%),radial-gradient(34% 24% at 94% 40%,rgba(255,210,63,.10),transparent 70%)}
-.apk-notice-box,.dn-card,.ft-box,.pd-chip,.pd-tier,.rip-card,.st-card,.st-sheet,.ts-panel,.tt-box,.tv-entry,a.tv-entry,.streak,.card{background:radial-gradient(circle at var(--mx,50%) var(--my,0%),rgba(255,255,255,var(--ga,0)),transparent 48%),linear-gradient(180deg,rgba(255,255,255,.12),rgba(255,255,255,0) 40%),var(--gl)!important;-webkit-backdrop-filter:blur(10px) saturate(140%);backdrop-filter:blur(10px) saturate(140%);border-color:color-mix(in srgb,var(--line) 38%,transparent)!important;box-shadow:0 8px 22px rgba(0,0,0,.20),inset 0 1px 0 rgba(255,255,255,.38)!important}
-.apk-notice-box{background:radial-gradient(circle at var(--mx,50%) var(--my,0%),rgba(255,255,255,var(--ga,0)),transparent 48%),linear-gradient(var(--hl),var(--hl)) top/100% 8px no-repeat,linear-gradient(180deg,rgba(255,255,255,.12),rgba(255,255,255,0) 40%),color-mix(in srgb,var(--card) 95%,transparent)!important}
-.apk-notice-box,.card,.dn-card,.pd-tier,.rip-card,.tt-box,.st-card{transition:transform .18s ease-out;will-change:transform}
+.apk-notice-box,.dn-card,.ft-box,.pd-tier,.rip-card,.st-card,.st-sheet,.ts-panel,.tt-box,.tv-entry,a.tv-entry,.streak,.card{background:radial-gradient(circle at var(--mx,50%) var(--my,0%),rgba(255,255,255,var(--ga,0)),transparent 48%),linear-gradient(#fff,#fff) calc(100% - 17px) 10px/2px 22px no-repeat,linear-gradient(#fff,#fff) calc(100% - 27px) 20px/22px 2px no-repeat,radial-gradient(circle at calc(100% - 16px) 21px,rgba(255,255,255,.95),rgba(255,255,255,0) 11px),linear-gradient(180deg,rgba(255,255,255,.12),rgba(255,255,255,0) 40%),var(--gl)!important;-webkit-backdrop-filter:blur(10px) saturate(150%);backdrop-filter:blur(10px) saturate(150%);border-color:color-mix(in srgb,var(--line) 40%,rgba(255,255,255,.45))!important;box-shadow:0 8px 22px rgba(0,0,0,.22),inset 0 1px 0 rgba(255,255,255,.45),inset 0 0 0 1px rgba(255,255,255,.08)!important}
+.apk-notice-box{background:radial-gradient(circle at var(--mx,50%) var(--my,0%),rgba(255,255,255,var(--ga,0)),transparent 48%),linear-gradient(#fff,#fff) calc(100% - 17px) 10px/2px 22px no-repeat,linear-gradient(#fff,#fff) calc(100% - 27px) 20px/22px 2px no-repeat,radial-gradient(circle at calc(100% - 16px) 21px,rgba(255,255,255,.95),rgba(255,255,255,0) 11px),linear-gradient(var(--hl),var(--hl)) top/100% 8px no-repeat,linear-gradient(180deg,rgba(255,255,255,.12),rgba(255,255,255,0) 40%),color-mix(in srgb,var(--card) 95%,transparent)!important}
+.card:nth-child(odd){transform:perspective(900px) rotateY(-2deg) rotateX(.8deg)}
+.card:nth-child(even){transform:perspective(900px) rotateY(2deg) rotateX(.8deg)}
+.dn-card,.pd-tier,.rip-card,.st-card,.tt-box{transform:perspective(900px) rotateY(-1.5deg) rotateX(.6deg)}
+.apk-notice-box,.card,.dn-card,.pd-tier,.rip-card,.tt-box,.st-card{transition:transform .18s ease-out}
 .fh-seg,.fh-note,.fh-opt,.fh-drop{-webkit-backdrop-filter:none;backdrop-filter:none}
 @media(prefers-reduced-motion:reduce){.apk-notice-box,.card,.dn-card,.pd-tier,.rip-card,.tt-box,.st-card{transition:none}}
-
-/* ===== Waktu Sholat: kartu kaca biru miring + kilau (jelas terbaca) ===== */
-.sh-page .sh-next,.sh-page .sh-card{--bl:linear-gradient(145deg,rgba(52,128,196,.92),rgba(22,64,120,.90));position:relative;color:#fff;border:1.5px solid rgba(255,255,255,.55)!important;background:radial-gradient(circle at var(--mx,25%) var(--my,0%),rgba(255,255,255,var(--ga,.10)),transparent 50%),linear-gradient(115deg,rgba(255,255,255,.28) 0,rgba(255,255,255,.06) 32%,rgba(255,255,255,0) 52%),var(--bl)!important;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);box-shadow:0 14px 30px rgba(10,40,90,.45),inset 0 1px 0 rgba(255,255,255,.7),inset 0 -1px 0 rgba(255,255,255,.2)!important;text-shadow:0 1px 2px rgba(0,25,60,.55)}
-.sh-page .sh-next{padding:18px 20px;border-radius:22px;transform:perspective(900px) rotateY(-7deg) rotateX(3deg);transform-origin:50% 50%}
-.sh-page .sh-next small{font-size:13px;font-weight:700;color:#d9ecff;opacity:1}
-.sh-page .sh-next strong{color:#fff;font-size:clamp(30px,9vw,42px)}
-.sh-page .sh-next span{font-size:14px;font-weight:700;color:#fff}
-.sh-page .sh-next::after{content:"";position:absolute;top:-12px;right:10px;width:38px;height:38px;pointer-events:none;background:linear-gradient(#fff,#fff) center/2px 100% no-repeat,linear-gradient(#fff,#fff) center/100% 2px no-repeat,radial-gradient(circle,rgba(255,255,255,.95) 0,rgba(255,255,255,.35) 22%,transparent 62%);animation:kilau 2.6s ease-in-out infinite}
-@keyframes kilau{0%,100%{transform:scale(.55) rotate(0);opacity:.55}50%{transform:scale(1) rotate(45deg);opacity:1}}
-.sh-page .sh-card{border-radius:18px}
-.sh-page .sh-card:nth-child(odd){transform:perspective(700px) rotateY(-5deg)}
-.sh-page .sh-card:nth-child(even){transform:perspective(700px) rotateY(5deg)}
-.sh-page .sh-card span{font-size:14px;font-weight:800;color:#fff}
-.sh-page .sh-card b{font-size:28px;color:#fff}
-.sh-page .sh-card em{font-size:11px;font-weight:800;color:#d9ecff}
-.sh-page .sh-card.now{--bl:linear-gradient(145deg,#ffe066,#ffb703);color:#16130f;border-color:#fff!important;text-shadow:none;box-shadow:0 0 0 2px rgba(255,255,255,.7),0 14px 30px rgba(255,183,3,.45),inset 0 1px 0 rgba(255,255,255,.85)!important}
-.sh-page .sh-card.now span,.sh-page .sh-card.now b,.sh-page .sh-card.now em{color:#16130f}
-.sh-page .sh-card.jum{border-style:dashed!important}
-@media(prefers-reduced-motion:reduce){.sh-page .sh-next::after{animation:none}}
 
 /* ===== Sholat: ringan & teks jelas ===== */
 .sh-page .sh-next,.sh-page .sh-card{--bl:linear-gradient(145deg,rgba(40,112,184,.97),rgba(18,56,112,.96));-webkit-backdrop-filter:none!important;backdrop-filter:none!important;text-shadow:0 1px 1px rgba(0,25,60,.45);transition:none;will-change:auto;-webkit-font-smoothing:antialiased}
