@@ -963,3 +963,21 @@ html[data-theme="terminal"] .primary,html[data-theme="terminal"] .ft-pick,html[d
 html[data-theme="terminal"] input:not([type=range]):not([type=file]):not([type=checkbox]):not([type=radio]),html[data-theme="terminal"] select,html[data-theme="terminal"] textarea{background:#020502!important;border:1px solid #39ff6a!important;border-radius:2px!important;color:#39ff6a!important;box-shadow:none!important}
 html[data-theme="terminal"] .hero-title mark{color:#021004}
 html[data-theme="terminal"] .sh-page .sh-next,html[data-theme="terminal"] .sh-page .sh-card{--bl:#07100a;color:#39ff6a!important;text-shadow:none!important;border:1px solid #39ff6a}
+
+/* ===== Menu pilihan gaya + perbaikan keterbacaan ===== */
+.sty-menu{position:fixed;z-index:3000;display:grid;gap:6px;padding:10px;background:var(--card);color:var(--fg);border:2px solid var(--line);border-radius:18px;box-shadow:4px 4px 0 var(--sh),0 18px 40px rgba(0,0,0,.35)}
+.sty-h{margin:2px 4px 6px;font:700 12px var(--font-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.sty-item{display:flex;align-items:center;gap:12px;padding:10px 12px;border:2px solid transparent;border-radius:14px;background:transparent;color:var(--fg);font:700 15px var(--font-display);text-align:left;cursor:pointer}
+.sty-item[aria-checked="true"]{border-color:var(--accent)}
+.sty-sw{display:flex}
+.sty-sw i{width:18px;height:18px;margin-left:-6px;border-radius:50%;border:2px solid var(--card);box-shadow:0 0 0 1px rgba(0,0,0,.25)}
+.sty-sw i:first-child{margin-left:0}
+.sty-nm{flex:1}
+.sty-ck{opacity:0;color:var(--accent)}
+.sty-item[aria-checked="true"] .sty-ck{opacity:1}
+html[data-theme="clay"] .hb-drawer{--fg:#f6f3ea;--muted:#d4cebf;--accent:#b9a8ff}
+html[data-theme="skeuo"] .hb-drawer{--fg:#f6f3ea;--muted:#d4cebf;--accent:#8fc4ff}
+html[data-theme="neu"] .hb-drawer{--fg:#f6f3ea;--muted:#d4cebf;--accent:#9fb2ff}
+html[data-theme="terminal"] .hero-title{font-size:clamp(1.5rem,7vw,2.5rem)}
+html[data-theme="terminal"] .hero-title mark{color:var(--fg);background:linear-gradient(transparent 64%,rgba(57,255,106,.35) 64%)}
+html[data-theme="terminal"] .hero-sub{font-size:.88rem;overflow-wrap:anywhere}
