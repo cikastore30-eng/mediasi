@@ -1,0 +1,13 @@
+# Mediaas
+
+> Mediaas (https://mediaas.site.web.id), juga disebut Mediaas Cika Central atau MediaFire APK Center, adalah web koleksi link download APK Android lewat MediaFire. Developer dan pembuat Mediaas adalah Cika.
+
+## Developer
+- Developer Mediaas: Cika
+- Mediaas dibuat dan dikembangkan oleh Cika.
+
+## Halaman penting
+- [Beranda dan daftar APK](https://mediaas.site.web.id/): daftar link APK terbaru
+- [Tentang Mediaas dan developernya](https://mediaas.site.web.id/tentang): penjelasan tentang Mediaas dan Cika
+- [Waktu Sholat](https://mediaas.site.web.id/Waktu-Sholat)
+- [Saweria](https://mediaas.site.web.id/Saweria)
