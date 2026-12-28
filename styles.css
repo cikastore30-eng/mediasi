@@ -981,3 +981,16 @@ html[data-theme="neu"] .hb-drawer{--fg:#f6f3ea;--muted:#d4cebf;--accent:#9fb2ff}
 html[data-theme="terminal"] .hero-title{font-size:clamp(1.5rem,7vw,2.5rem)}
 html[data-theme="terminal"] .hero-title mark{color:var(--fg);background:linear-gradient(transparent 64%,rgba(57,255,106,.35) 64%)}
 html[data-theme="terminal"] .hero-sub{font-size:.88rem;overflow-wrap:anywhere}
+
+/* ===== Info developer (HTML biasa, terbaca robot) ===== */
+.about-static{max-width:720px;margin:36px auto 0;padding:0 18px 120px;color:var(--fg)}
+.about-static .ab-card{padding:18px;border:2px solid var(--line);border-radius:18px;background:var(--card);box-shadow:4px 4px 0 var(--sh)}
+.about-static h2{margin:0 0 8px;font:800 1.4rem var(--font-display)}
+.about-static h3{margin:18px 0 6px;font:700 1.05rem var(--font-display)}
+.about-static p,.about-static dd{margin:0 0 8px;color:var(--muted);line-height:1.65}
+.about-static strong,.about-static dt{color:var(--fg)}
+.about-static dt{font-weight:700}
+.about-static a{color:var(--fg);text-decoration:underline}
+.ab-dl{display:grid;grid-template-columns:max-content 1fr;gap:6px 14px;margin:10px 0}
+.ab-dl dd{margin:0}
+.ab-copy{margin-top:14px!important;font-size:12.5px}
