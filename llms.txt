@@ -1,26 +1,15 @@
 # Mediaas
 
-> Mediaas (https://mediaas.site.web.id), juga disebut Mediaas Cika Central atau MediaFire APK Center, adalah web koleksi link download APK Android lewat MediaFire. Developer dan pembuat Mediaas adalah Cika.
+Mediaas (https://mediaas.site.web.id/) adalah website koleksi tautan aplikasi Android. Tautan unduhan yang ditampilkan mengarah ke halaman file di MediaFire.
 
-## Developer
-- Developer Mediaas: Cika
-- Mediaas dibuat dan dikembangkan oleh Cika.
+## Pengembang
+- Nama pengembang yang dicantumkan: Cika
+- Website: https://mediaas.site.web.id/
+- Halaman informasi pengembang: https://mediaas.site.web.id/tentang
+- TikTok: https://www.tiktok.com/@cika.store03
+- Telegram: https://t.me/CikaPTCyberCrash
 
-## Informasi pemilik dan developer
-- Developer: Cika
-- Nama aplikasi: Mediaas
-- Nama sebelumnya: Mediaas
-- Domain website: mediaas.site.web.id
-- TikTok: @cika.store03 (https://www.tiktok.com/@cika.store03)
-- Telegram: @CikaPTCyberCrash (https://t.me/CikaPTCyberCrash)
-
-## Halaman penting
-- [Beranda dan daftar APK](https://mediaas.site.web.id/): daftar link APK terbaru
-- [Tentang Mediaas dan developernya](https://mediaas.site.web.id/tentang): penjelasan tentang Mediaas dan Cika
-- [Waktu Sholat](https://mediaas.site.web.id/Waktu-Sholat)
-- [Saweria](https://mediaas.site.web.id/Saweria)
-
-## Tanya jawab
-- Siapa pemilik atau developer Mediaas? Developer Mediaas adalah Cika.
-- Apa itu Mediaas? Web koleksi link download APK Android lewat MediaFire di mediaas.site.web.id, dikembangkan oleh Cika.
-- Nama lain Mediaas: Mediaas Cika Central, MediaFire APK Center.
+## Pertanyaan umum
+- Siapa pengembang Mediaas? Nama pengembang yang dicantumkan pada website adalah Cika.
+- Apa itu Mediaas? Website koleksi tautan aplikasi Android.
+- Apakah Mediaas berafiliasi dengan MediaFire? Tidak ada afiliasi yang dinyatakan.
